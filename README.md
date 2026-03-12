@@ -1,20 +1,57 @@
-<<<<<<< HEAD
-# React + Vite
+# Inventory Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time inventory management web application built with React.js, Redux Toolkit, and Firebase Realtime Database.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React.js + Vite
+- Redux Toolkit + Redux Thunk
+- Firebase Realtime Database
+- Custom CSS (no UI library)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Add new products with name, category, stock quantity and price
+- View all products in a clean data table
+- Edit product details with instant sync
+- Delete products with confirmation alert
+- Low stock alert for products below 10 units
+- Search products by name or category
+- Sort products by name, stock or price
+- Real-time sync with Firebase
 
-## Expanding the ESLint configuration
+## Project Structure
+```
+inventory-tracker/
+├── index.html
+├── vite.config.js
+├── src/
+│   ├── app/
+│   │   └── store.js
+│   ├── features/
+│   │   └── inventory/
+│   │       ├── inventorySlice.js
+│   │       └── inventoryThunks.js
+│   ├── firebase/
+│   │   └── firebaseConfig.js
+│   ├── components/
+│   │   ├── ProductTable.jsx
+│   │   ├── AddProductForm.jsx
+│   │   └── EditProductModal.jsx
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# inventory-tracker
->>>>>>> c0155abf510867581f97c2a6bd381ea132634081
+## Live Demo
+
+https://inventory-tracker-nu.vercel.app
+
+<img width="1909" height="701" alt="Screenshot 2026-03-12 093356" src="https://github.com/user-attachments/assets/dde0eb70-0f0b-4810-9f6f-07cc76949260" />
+<img width="1913" height="802" alt="Screenshot 2026-03-12 093716" src="https://github.com/user-attachments/assets/fad436b4-c34f-4249-8f45-60fd7bac6543" />
+<img width="1910" height="846" alt="Screenshot 2026-03-12 093750" src="https://github.com/user-attachments/assets/9d9e732c-f71c-4182-bf19-3c01a6fafac8" />
+<img width="1900" height="785" alt="Screenshot 2026-03-12 093813" src="https://github.com/user-attachments/assets/ce4efffe-893c-48b3-836b-13f63a298e84" />
+<img width="918" height="551" alt="Screenshot 2026-03-12 095459" src="https://github.com/user-attachments/assets/5fef21b4-aaf1-4d02-9c91-75236e17bc79" />
+<img width="1162" height="197" alt="Screenshot 2026-03-12 095520" src="https://github.com/user-attachments/assets/9296e35e-abaf-4719-8eab-d1ed94fae4cf" />
+
+
